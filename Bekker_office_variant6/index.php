@@ -71,7 +71,6 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     $formData = $_SESSION['form_data'];
     
     foreach ($_POST as $key => $value) {
-        //проверяет, начинается ли ключ с 'item_'
         if (strpos($key, 'item_') === 0) {
             $_SESSION['quantities'][$key] = (int)$value;
         }
@@ -134,13 +133,26 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         
         $orderProcessed = true;
     }
-} elseif (isset($_SESSION['form_data'])) { //Восстановление данных
+    
+    if ($orderProcessed) {
+        header('Location: index.php?order_success=1');
+        exit;
+    } else {
+        header('Location: index.php');
+        exit;
+    }
+    
+} elseif (isset($_SESSION['form_data'])) {
     $formData = $_SESSION['form_data'];
     $quantities = $_SESSION['quantities'] ?? $quantities;
     
     if (isset($_SESSION['custom_prices'])) {
         $prices = $_SESSION['custom_prices'];
     }
+}
+
+if (isset($_GET['order_success']) && isset($_SESSION['last_order'])) {
+    $orderProcessed = true;
 }
 
 function loadComponent($filename) {
@@ -167,7 +179,6 @@ $ordersHistory = $_SESSION['orders_history'] ?? [];
     
     <div class="order-form">
         <h1>Заказ мебели</h1>
-        <!-- action="" - на ту же страницу -->
         <form method="POST" action="" enctype="multipart/form-data">
             <div class="form-row">
                 <div class="form-group">

@@ -1,0 +1,282 @@
+.order-form {
+  max-width: 1200px;
+  margin: 100px auto 50px;
+  padding: 30px;
+  background: rgba(77, 77, 77, 0.329);
+  border-radius: 10px;
+  border: 1px solid rgba(255, 195, 75, 0.3);
+}
+
+.order-form h1 {
+  color: #e2a22b;
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 32px;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  margin-bottom: 30px;
+  padding: 20px;
+  background: rgba(0, 0, 0, 0.3);
+  border-radius: 8px;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+.form-group label {
+  display: block;
+  color: #e2a22b;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+.form-group input,
+.form-group select,
+.form-group input[type="file"] {
+  width: 100%;
+  padding: 10px;
+  background: rgba(30, 30, 30, 0.8); /* Тёмный фон для select */
+  border: 1px solid rgba(255, 195, 75, 0.3);
+  color: white; /* Белый текст */
+  border-radius: 5px;
+}
+
+/* Специально для select option - исправляем белый текст на белом фоне */
+.form-group select option {
+  background-color: #333; /* Тёмный фон для выпадающего списка */
+  color: white; /* Белый текст */
+  padding: 10px;
+}
+
+.form-group select option:hover,
+.form-group select option:focus,
+.form-group select option:active,
+.form-group select option:checked {
+  background-color: #e2a22b; /* Оранжевый фон при наведении/выборе */
+  color: #000; /* Чёрный текст для контраста */
+}
+
+.form-group input[type="file"] {
+  padding: 8px;
+  color: #ddd;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  outline: none;
+  border-color: #e2a22b;
+}
+
+.items-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.item-card {
+  background: rgba(0, 0, 0, 0.5);
+  padding: 20px;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 195, 75, 0.2);
+}
+
+.item-card h3 {
+  color: #e2a22b;
+  margin-bottom: 15px;
+  font-size: 20px;
+}
+
+.price-info {
+  color: #ddd;
+  margin-bottom: 15px;
+  font-size: 18px;
+}
+
+.price-info span {
+  color: #e2a22b;
+  font-weight: bold;
+}
+
+.form-group input[type="number"] {
+  -moz-appearance: textfield;
+}
+
+.form-group input[type="number"]::-webkit-outer-spin-button,
+.form-group input[type="number"]::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.file-info {
+  margin-top: 5px;
+  font-size: 12px;
+  color: #aaa;
+}
+
+.submit-btn {
+  display: block;
+  width: 100%;
+  padding: 15px;
+  background: linear-gradient(45deg, #d77a00, #dc951a);
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 18px;
+  cursor: pointer;
+  transition: all 0.3s;
+  margin-top: 20px;
+}
+
+.submit-btn:hover {
+  background: linear-gradient(45deg, #b36600, #c47c15);
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(255, 167, 43, 0.4);
+}
+
+.orders-history {
+  margin-top: 40px;
+  padding: 20px;
+  background: rgba(0, 0, 0, 0.3);
+  border-radius: 8px;
+  border: 1px solid rgba(255, 195, 75, 0.2);
+}
+
+.orders-history h2 {
+  color: #e2a22b;
+  margin-bottom: 20px;
+  font-size: 24px;
+}
+
+.history-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.clear-history-btn {
+  padding: 8px 15px;
+  background: rgba(255, 0, 0, 0.2);
+  border: 1px solid #ff4444;
+  color: #ff4444;
+  text-decoration: none;
+  border-radius: 5px;
+  font-size: 14px;
+  transition: all 0.3s;
+}
+
+.clear-history-btn:hover {
+  background: rgba(255, 0, 0, 0.3);
+  transform: translateY(-2px);
+}
+
+.order-item {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 15px;
+  margin-bottom: 15px;
+  border-radius: 5px;
+  border-left: 3px solid #e2a22b;
+}
+
+.order-item-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.order-number {
+  font-size: 18px;
+  font-weight: bold;
+  color: #e2a22b;
+}
+
+.order-date {
+  color: #aaa;
+  font-size: 14px;
+}
+
+.order-summary {
+  color: #ddd;
+  font-size: 14px;
+}
+
+.order-summary span {
+  color: #e2a22b;
+  font-weight: bold;
+}
+
+.order-result {
+  margin-top: 30px;
+  padding: 20px;
+  background: rgba(76, 175, 80, 0.1);
+  border: 1px solid #4caf50;
+  border-radius: 8px;
+}
+
+.order-result h2 {
+  color: #4caf50;
+  margin-bottom: 15px;
+}
+
+.order-details {
+  color: #ddd;
+}
+
+.order-details table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 15px 0;
+}
+
+.order-details th,
+.order-details td {
+  padding: 10px;
+  text-align: left;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.order-details th {
+  color: #e2a22b;
+}
+
+.total-row {
+  font-size: 20px;
+  font-weight: bold;
+  color: #e2a22b;
+  text-align: right;
+  margin-top: 15px;
+}
+
+.download-all-btn {
+  display: inline-block;
+  padding: 15px 30px;
+  background: linear-gradient(45deg, #d77a00, #dc951a);
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  margin-top: 20px;
+  font-size: 18px;
+  font-weight: bold;
+  transition: all 0.3s;
+}
+
+.download-all-btn:hover {
+  background: linear-gradient(45deg, #b36600, #c47c15);
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(255, 167, 43, 0.4);
+}
+
+.invoice-number {
+  font-size: 24px;
+  color: #e2a22b;
+  text-align: center;
+  margin: 20px 0;
+  font-weight: bold;
+}

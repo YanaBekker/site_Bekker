@@ -112,7 +112,8 @@ function createInvoiceExcel($order, $invoiceNumber) {
         $drawing->setOffsetX(10);
         $drawing->setWorksheet($sheet);
     }
-    
+    $sheet->getStyle('С')->getStartColor()->setARGB('FFFF0000');
+
     $row++;
     $sheet->mergeCells('A' . $row . ':E' . $row);
     $sheet->setCellValue('A' . $row, 'ИТОГО:');
@@ -149,6 +150,10 @@ function createInvoiceExcel($order, $invoiceNumber) {
         $sheet->getColumnDimension($col)->setAutoSize(true);
     }
     
+    
+    
+    
+
     return $spreadsheet;
 }
 
