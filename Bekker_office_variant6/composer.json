@@ -1,0 +1,9 @@
+{
+  "require": {
+    "phpoffice/phpspreadsheet": "^1.29",
+    "phpoffice/phpword": "^1.4",
+    "tecnickcom/tcpdf": "^6.11",
+    "tecnickcom/tc-lib-barcode": "2.3",
+    "ncjoes/office-converter": "^1.0"
+  }
+}
